@@ -1,0 +1,109 @@
+#---------------------------------task_02
+
+print()
+
+
+fruits = ["apple", "banana"]
+fruits.append("mango")
+print(fruits)
+
+dryfruits = ["badam", "kaju",]
+dryfruits. append("kismiss")
+print(dryfruits)
+
+
+friends = ["arpit","abhishek"]
+friends.append("shritej")
+print(friends)
+
+print()
+
+fruits = ["apple", "banana", "mango"]
+fruits.clear()
+print(fruits)
+
+friends = ['Abhishek', 'Arpit', 'Ayush']
+friends.clear()
+print(friends)
+
+print()
+
+fruits = ["apple", "banana"]
+fruits.insert(1,"orange")
+print(fruits)
+
+Bike = ['splendor', 'pulsur']
+Bike.insert(2,'ninja')
+print(Bike)
+
+
+print()
+
+
+fruits = ["apple", "banana"]
+fruits.extend(["mango", "grapes"])
+print(fruits)
+
+itcompanies = ['TCS', 'infosys',]
+itcompanies.extend(['Wipro', 'HCL'])
+print(itcompanies)
+
+print()
+
+fruits = ["apple", "ananas", "mango"]
+fruits.remove("ananas")
+print(fruits)
+
+Bike = ['splendor', 'pulsur', 'ninja']
+Bike.remove('ninja')
+print(Bike)
+
+
+print()
+
+fruits = ["apple", "banana", "mango"]
+fruits.pop()
+print(fruits)
+
+flowers = ['rose', 'lily', 'sunflower']
+flowers.pop()
+print(flowers)
+
+
+
+print()
+
+nums = [10, 50, 30, 30, 20]
+print(nums.index(20))
+
+nums = [50, 60, 50, 38]
+print(nums.index(50,))
+
+print()
+
+nums = [1, 2, 2, 3]
+print(nums.count(2))
+
+nums = [8, 4, 8, 4, 6,]
+print(nums.count(6))
+
+print()
+
+nums = [4, 1, 3, 2]
+nums.sort()
+print(nums)
+
+nums = [6, 4, 3, 3, 8, 8]
+nums.sort()
+print(nums)
+
+
+print()
+
+nums = [1, 6, 3]
+nums.reverse()
+print(nums)
+
+nums = [2, 3, 6, 3, 3]
+nums.reverse()
+print(nums)
